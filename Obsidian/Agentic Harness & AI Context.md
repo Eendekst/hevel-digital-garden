@@ -2,16 +2,16 @@
 title: "Agentic Harness & AI Context"
 publish: true
 created: 2026-08-07
-modified: 2026-09-08
+modified: 2026-12-24
 author: Jason
 description: "Comprehensive architecture guide to engineering local AI context, agentic harnesses, MCP tool registries, and empirical verification loops."
 tags: [ai, data, data-science, mastery, technology]
 aliases: ["Agentic Harness", "AI Context Engineering"]
 cssclasses: []
-cover: "[[BRAND/Garden/Assets/Sadly-creative.gif]]"
+cover: "[[Assets/Sadly-creative.gif]]"
 ---
 > [!KEY TAKEAWAY]
-> An **Agentic Harness** is a structured local environment (files & folders)—which can scale pragmatically from a single high-density `CONTEXT.md` file up to multi-layer rules, tool protocols (MCP), and verification loops—that constrains and orchestrates Large Language Models into deterministic execution partners. Grounding AI in local file context eliminates architectural drift, token waste, and cognitive fatigue.
+> An **Agentic Harness** is a structured local environment (files & folders)—which can scale **pragmatically** from a single high-density `CONTEXT.md` file up to multi-layer rules, tool protocols (MCP), and verification loops—that constrains and orchestrates Large Language Models into deterministic execution partners. Grounding AI in local file context eliminates architectural drift, token waste, and cognitive fatigue.
 
 *This guide was designed for [Google Antigravity](https://antigravity.google/) users.*
 
@@ -36,7 +36,7 @@ An Agentic Harness consists of four foundational layers:
 
 ## Why does AI need structured context?
 
-**Without structured local context, AI models operate as blank slates with zero memory of your codebase conventions, API schemas, or architectural constraints.** Relying solely on raw prompts leads to three critical failure modes:
+**Without structured local context, AI models operate as blank slates with zero memory of your codebase conventions, API schemas, or architectural constraints.** Relying solely on prompt leads to three critical failure modes:
 
 1. **Hallucination & Architectural Drift**: The model imports non-existent libraries, fabricates parameter types, and violates project patterns.
 2. **Cognitive Fatigue**: The developer wastes hours re-explaining folder hierarchies and tech stack rules in every prompt.

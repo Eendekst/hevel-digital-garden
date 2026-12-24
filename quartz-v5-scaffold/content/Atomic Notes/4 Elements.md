@@ -2,14 +2,14 @@
 title: 4 Elements
 publish: true
 created: 2026-11-19
-modified: 2026-11-19
+modified: 2026-12-24
 author: Jason
 description: Describing the 4 pillars of human reality
 tags:
   - "#anthropology"
 aliases: []
 cssclasses: []
-cover: "[[BRAND/Garden/Assets/desk-setup-in-the-jungle.jpg]]"
+cover: "[[Assets/desk-setup-in-the-jungle.jpg]]"
 ---
 # Debunking the 4 Natural Elements
 

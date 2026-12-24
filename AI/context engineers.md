@@ -2,7 +2,7 @@
 title: "context engineers"
 publish: true
 created: 2026-07-11
-modified: 2026-09-08
+modified: 2026-12-24
 author: Jason
 description: "Why AI engineers are evolving into context engineers: mastering prompt scoping, local knowledge retrieval, and deterministic agent harnesses."
 tags: [ai]
@@ -10,15 +10,15 @@ aliases: ["context engineer", "agentic harness"]
 cssclasses: []
 cover: "[[Free-Ghost.jpg]]"
 ---
-# Context Engineers: The System Orchestrators of Agentic AI
+# Context Engineers: The Orchestrators of Agentic AI
 ___
 
 > [!KEY TAKEAWAY]
-> A **Context Engineer** is a software architect who designs the cognitive environment—instructions, workspace memory, tool protocols, and guardrails—surrounding an AI model. Rather than writing raw procedural code, context engineers structure deterministic **Markdown files** to orchestrate autonomous Large Language Models.
+> A **Context Engineer** is a software architect who designs the cognitive environment (context)—instructions, workspace memory, tool protocols, and guardrails—surrounding an AI model. Rather than writing raw procedural code, context engineers structure deterministic **Markdown files** to orchestrate AI models.
 
 ## What is a Context Engineer?
 
-**A Context Engineer is an agentic systems designer who constructs the operational environment that constrains and directs AI models.** As foundation models reach performance equilibrium, the primary bottleneck in software engineering is no longer raw model intelligence—it is the quality, structure, and precision of the local context provided to the model.
+**A Context Engineer is an agentic systems designer who constructs the context that constrains and directs AI models.** As AI models reach a performance threshold, the primary bottleneck in AI engineering is no longer raw model intelligence it is the quality, structure, and precision of the local context provided to the model.
 
 > "Context accounts for 90% of your AI capabilities and intelligence; the remaining 10% comes from the model you choose to place in your harness."
 

@@ -2,9 +2,9 @@
 title: Home
 publish: true
 created: 2026-07-10
-modified: 2026-09-08
+modified: 2026-12-24
 author: Jason
-description: Sovereign Technology & Agentic AI Architect Lab, Faith, Geopolitics, and Knowledge Garden by Jason G.
+description: Hevel's Digital Garden homepage. Faith + Tech = Truth
 tags:
   - ai
   - technology
@@ -12,38 +12,40 @@ tags:
   - obsidian
   - data-sovereignty
 aliases:
+  - Home
   - Here
   - landing page
 cssclasses: []
 cover: "[[Assets/Open-Mind-Walk.jpg]]"
 ---
-# I'm a work in progress, this is just my current understanding
+# True Intelligence in the Era of AI
 ---
 >*"For no other foundation can anyone lay than that which is laid, which is Jesus Christ."
 >-1 Corinthians 3:11*
 
 > [!KEY TAKEAWAY] Welcome to Hevel's Digital Garden
-> **[[Hevel]]** is a brand and digital garden founded by Jason G., combining biblical wisdom and digital sovereignty to transform local-first [Obsidian](https://obsidian.md/) vaults into augmented intelligence systems. A **[[Digital Garden]]** is a bi-directionally linked knowledge network, a "Wiki" published directly from a local-first Markdown vault, prioritizing continuous idea cultivation and non-linear exploration over static, chronological blogging.
+> **[[Hevel]]** is a brand and [[Obsidian/The Digital Garden Strategy|Digital garden]] founded by Jason G., combining biblical wisdom and digital sovereignty to transform local-first [Obsidian](https://obsidian.md/) vaults into augmented intelligence sovereign systems. A **Digital Garden** is a bi-directionally linked knowledge network, a "Wiki" published directly from a folder in the creator's machine, prioritizing continuous idea cultivation and non-linear exploration over chronological blogging.
 
 ---
 
 ## Our Expertise
+### Augmented Intelligence
 
-Explore the primary knowledge pillars cultivated across this website:
+Extended Mind Theory, biological memory expansion, and "True AI"
 
-| District                      | Core Focus & Flagship Concept                                              | Key Flagship Note                                                                                   |
-| :---------------------------- | :------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------- |
-| **Agentic AI & Harnesses**    | Context engineering, MCP registries, and deterministic agent orchestration | [[Obsidian/Agentic Harness & AI Context\|Agentic Harness & AI Context]]                             |
-| **Augmented Intelligence**    | Extended Mind Theory, biological memory expansion, and "True AI"           | [[Obsidian/Augmented Intelligence\|Augmented Intelligence]]                                         |
-| **Vault Architecture & YAML** | Local-first file systems, plain-text longevity, and metadata metacognition | [[Obsidian/How to build your vault\|How to build your vault]]                                       |
-| **Empirical Data Science**    | Signal extraction, APPASA protocol, and Big Picture dashboards             | [[Obsidian/Data Science & Empirical Signal Extraction\|Data Science & Empirical Signal Extraction]] |
-| **Faith & Sovereignty**       | Biblical alignment, psalm wisdom, and moral sovereignty                    | [[Hevel/Hevel\|Hevel Philosophy]]                                                                   |
+>[[Augmented Intelligence]]
+
+### Agentic AI & Harnesses
+
+Context engineering, MCP registries, and deterministic agent orchestration
+
+>[[Obsidian/Agentic Harness & AI Context|Agentic Harness & AI Context]]
 
 ---
 
 ## Faith + Tech = Truth
 ___
-Our generation is marked by a technological turning point; Artificial Intelligence, an alternate rendering of knowledge. 
+Our generation is marked by a technological turning point; Artificial Intelligence, an alternate rendering of information. 
 
 Artificial means:
 * Imitative

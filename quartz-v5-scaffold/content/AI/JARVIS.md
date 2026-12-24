@@ -1,11 +1,14 @@
 ---
-title: "JARVIS"
+title: JARVIS
 publish: true
 created: 2026-04-09
-modified: 2026-09-08
+modified: 2026-12-24
 author: Jason
 description: "Conceptualizing a personal JARVIS architecture: local-first agentic assistants grounded in personal knowledge bases and autonomous tool execution."
-tags: [vision, future, ai]
+tags:
+  - vision
+  - future
+  - ai
 aliases: []
 cssclasses: []
 cover: "[[Inspired-robot.jpg]]"
@@ -24,4 +27,6 @@ To achieve JARVIS, we need:
 2.  **Omniscience**: Full access to the user's [[digital brain]] and sensors.
 3.  **Proactivity**: Acting without being asked.
 
-This is the horizon we are marching towards.
+We have realized JARVIS with [Gemini Agent](https://gemini.google/overview/agent/) (documented in [[Hevel/Stack Officiel|Stack Officiel]]).
+
+

@@ -2,7 +2,7 @@
 title: "Why do you use a computer file system from the 70's"
 publish: true
 created: 2026-07-11
-modified: 2026-09-08
+modified: 2026-12-24
 author: Jason
 description: "Why hierarchical folder systems are obsolete: how Obsidian graph views and bi-directional linking liberate human thought from 1970s folders."
 tags: [technology]
@@ -11,15 +11,14 @@ cssclasses: []
 cover: "[[desk-setup-in-the-jungle.jpg]]"
 ---
 > [!KEY TAKEAWAY]
-> **Digital Sovereignty** is the principle of complete ownership over one's cognitive data and software environment, achieved by storing knowledge in open, local-first Markdown files rather than proprietary, cloud-locked databases. Replacing 1970s hierarchical filing cabinets with bi-directional relational graphs preserves data longevity and unlocks true augmented intelligence.
+> **Digital Sovereignty** is the principle of complete ownership over one's data and software environment, achieved by storing knowledge in open, loca files rather than proprietary, cloud-locked databases. 
+> Replacing the 1970s hierarchical filing cabinets with bi-directional relational graphs, Hevel unlocks data longevity and  true augmented intelligence.
 
 ## Why are 1970s Hierarchical Folders Obsolete?
 
-**The standard desktop folder system—nesting files inside folders, inside folders, inside more folders—was designed in the 1970s to mimic physical paper filing cabinets.** 
+**The standard desktop folder system, nesting files inside folders, inside folders, inside more folders—was designed in the 1970s to mimic physical paper filing cabinets.** 
 
-Human cognition does not operate in rigid linear silos. Your thoughts exist as an interconnected, associative web. Forcing your personal research, creative assets, and workflows into deep folder trees creates friction, silos information, and causes high-value insights to be forgotten.
-
-> "If your data is trapped in a proprietary cloud database, you do not own your thoughts—you rent them."
+Human cognition does not operate in rigid linear silos. Your thoughts exist as an interconnected, associative web. Forcing your personal research, creative assets, and workflows into deep folder trees creates friction, silos information, and causes high-value insights to be missed.
 
 ---
 

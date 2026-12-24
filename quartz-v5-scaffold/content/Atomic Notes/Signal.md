@@ -16,5 +16,5 @@ is the frequency we tune our lives to.
 
 I treat this website's [[Home|landing page]] as my online signal and document my philosophical findings here:
 1.  There are **[[Treasures in Darkness]]**.
-2. [[04_Publishing/Garden/quartz-engine/content/Atomic Notes/True Forgiveness|True Forgiveness]]
+2. [[Atomic Notes/True Forgiveness|True Forgiveness]]
 

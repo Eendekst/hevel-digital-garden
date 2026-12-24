@@ -2,7 +2,7 @@
 title: "Hevel"
 publish: true
 created: 2026-07-10
-modified: 2026-09-08
+modified: 2026-12-24
 author: Jason
 description: "The core philosophy of Hevel: exploring vapor, vanity, and enduring truth at the intersection of sovereign technology and biblical wisdom."
 tags: [hevel, philosophy, faith, technology]
@@ -41,16 +41,17 @@ To us, *hevel* is synonymous with **wisdom**: realizing the fleeting nature of w
 **Information dictates human thoughts, decisions, imagination, and culture.** In an age overwhelmed by misinformation and automated cognitive noise, Hevel exists to democratize sovereign intelligence tools.
 
 ### Hevel's Mission
-**To help humanity boost, develop, and bridge their ideas to AI through technological means.** We empower individuals to experience [[Obsidian/Augmented Intelligence|Augmented Intelligence (True AI)]] rather than becoming passive consumers of centralized algorithms.
+**To help humanity boost, develop, and bridge their ideas to AI through technological means.** We empower individuals to experience [[Obsidian/Augmented Intelligence|Augmented Intelligence (True AI)]] rather than becoming passive consumers of centralized algorithms, a band of bots and NPCs.
 
-- **Why**: Evolution demands it. Artificial Intelligence is transforming the global data landscape. This capability must not remain locked behind corporate walled gardens—it must be placed directly into sovereign human hands.
+- **Why**: Evolution demands it. Artificial Intelligence is transforming the global data landscape. This capability must not remain locked behind corporate walled gardens, it must be placed directly into sovereign human hands.
 - **How**: If you can read and write plain text, you can build an autonomous intelligence system in [Obsidian](https://obsidian.md/).
 
+> Consult our [[Stack Officiel|Official Development Stack]]
 ---
 
 ## [[Hevel/The extended mind theory|The Extended Mind Theory]] & Digital Brains
 
-**The Extended Mind Theory (Andy Clark, 1998) demonstrates that physical tools—notebooks, file systems, media archives—function as active extensions of the biological brain.**
+**The Extended Mind Theory (Andy Clark, 1998) demonstrates that physical tools, notebooks, file systems, media archives function as active extensions of the biological brain.**
 
 It is no longer theoretical. Sovereign [[Obsidian/digital brain|digital brains]] built on local Markdown files exist today. You can build your own to store, query, and synthesize any kind of data.
 

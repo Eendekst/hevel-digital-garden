@@ -1,0 +1,33 @@
+{
+	"nodes":[
+		{"id":"6f4cbc3d1b5b402c","type":"group","x":-511,"y":-1360,"width":2162,"height":575,"label":"Local Agentic IDE (e.g., Google Antigravity)"},
+		{"id":"784c31bb5d856f98","type":"group","x":152,"y":400,"width":835,"height":451,"label":"Cloud Personal Assistant (Gemini Agent)"},
+		{"id":"37a4cd516cfc573f","type":"group","x":-440,"y":-1228,"width":692,"height":312,"label":"Vault & Dev Agent"},
+		{"id":"39586a9a30c048c1","type":"group","x":987,"y":-1256,"width":602,"height":340,"label":"Ops & Research Agent"},
+		{"id":"67399ff79be3ec13","type":"text","text":"Project development planner","x":-18,"y":-1208,"width":250,"height":60},
+		{"id":"b8b0fa653b33873f","type":"text","text":"Finances","x":1007,"y":-1236,"width":250,"height":60},
+		{"id":"4e47fb6328c2fdb1","type":"text","text":"Research","x":1034,"y":-1138,"width":250,"height":60},
+		{"id":"d75af1c91de36401","type":"text","text":"Administration","x":1155,"y":-996,"width":250,"height":60},
+		{"id":"6f0898e044b148d1","type":"text","text":"Legal","x":1319,"y":-1232,"width":250,"height":60},
+		{"id":"5b3b04d1b1a2c431","type":"text","text":"Agent session logs","x":-420,"y":-996,"width":250,"height":60},
+		{"id":"c93736662d51501b","type":"text","text":"Calendar","x":216,"y":420,"width":250,"height":60},
+		{"id":"9abb55db2ddcb41f","type":"text","text":"Emails","x":378,"y":501,"width":250,"height":60},
+		{"id":"3339830e2657ac6f","type":"text","text":"Maps","x":673,"y":572,"width":250,"height":60},
+		{"id":"c3cfa2d174824352","type":"text","text":"Quick chats","x":437,"y":602,"width":250,"height":60},
+		{"id":"bfe840dc34de9c1a","type":"text","text":"Information gathering","x":717,"y":648,"width":250,"height":60},
+		{"id":"6c86654100f19b1f","type":"text","text":"Global context","x":172,"y":663,"width":250,"height":60},
+		{"id":"b84998a771340afd","type":"text","text":"Shared Cloud Bridge (Google Drive)","x":437,"y":-240,"width":250,"height":60},
+		{"id":"5b31ee398c8adfd0","type":"text","text":"Tasks","x":506,"y":771,"width":250,"height":60},
+		{"id":"e1ad82da35348a9c","type":"text","text":"Vault Context","x":-18,"y":-1052,"width":250,"height":60},
+		{"id":"59b659fbc2b1a2b4","type":"text","text":"Obsidian Changes","x":-420,"y":-1112,"width":250,"height":60},
+		{"id":"0213adf0dd0e0586","type":"text","text":"Stack & architecture context","x":-420,"y":-1208,"width":250,"height":60}
+	],
+	"edges":[
+		{"id":"96425916cdb07e4a","fromNode":"37a4cd516cfc573f","fromSide":"bottom","toNode":"b84998a771340afd","toSide":"top"},
+		{"id":"a991119f62b8e361","fromNode":"b84998a771340afd","fromSide":"top","toNode":"37a4cd516cfc573f","toSide":"bottom"},
+		{"id":"104d8acb3662d6db","fromNode":"b84998a771340afd","fromSide":"top","toNode":"39586a9a30c048c1","toSide":"bottom"},
+		{"id":"0191a11998e2b924","fromNode":"39586a9a30c048c1","fromSide":"bottom","toNode":"b84998a771340afd","toSide":"top"},
+		{"id":"8d7c29f802b2356d","fromNode":"784c31bb5d856f98","fromSide":"top","toNode":"b84998a771340afd","toSide":"bottom"},
+		{"id":"d992780fec1593d5","fromNode":"b84998a771340afd","fromSide":"bottom","toNode":"784c31bb5d856f98","toSide":"top"}
+	]
+}

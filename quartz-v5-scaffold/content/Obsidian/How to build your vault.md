@@ -2,13 +2,13 @@
 title: "How to build your vault"
 publish: true
 created: 2026-08-07
-modified: 2026-09-08
+modified: 2026-12-24
 author: Jason
 description: "Practical architectural guide to designing a sovereign local-first Obsidian vault with YAML metadata taxonomies, district routing, and folder hygiene."
 tags: [administration, data, obsidian, case-study, local-first]
 aliases: ["Local-First Vault Architecture", "Obsidian Vault Guide"]
 cssclasses: []
-cover: "[[BRAND/Garden/Assets/Miniature-man-in-giant-book.jpg]]"
+cover: "[[Assets/Miniature-man-in-giant-book.jpg]]"
 ---
 > [!KEY TAKEAWAY]
 > A **Sovereign Vault** separates local knowledge management from cloud lock-in by using plain-text Markdown files, clean YAML frontmatter, and shallow folder hierarchies connected through bi-directional wikilinks. Structuring your filesystem into clear functional districts prevents index bloat and empowers AI agents to navigate your knowledge base deterministically.
@@ -18,7 +18,7 @@ cover: "[[BRAND/Garden/Assets/Miniature-man-in-giant-book.jpg]]"
 # What is a Vault?
 
 > [!KEY CONCEPT] Sovereign Vault Architecture
-> A local-first filesystem paradigm where all personal knowledge, research, and documentation are stored in open standards (`.md`, `.png`, `.pdf`) on physical device storage, freeing the user from proprietary cloud platforms and vendor lock-in.
+> A local-first filesystem where all personal knowledge, research, and documentation are stored in open standards (`.md`, `.png`, `.pdf`) on physical device storage, freeing the user from cloud platforms and vendor lock-in.
 
 A vault is the sovereign folder on your computer system chosen to store your digital files. 
 

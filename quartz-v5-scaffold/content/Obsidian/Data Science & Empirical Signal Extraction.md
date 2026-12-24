@@ -2,25 +2,26 @@
 title: "Data Science & Empirical Signal Extraction"
 publish: true
 created: 2026-08-07
-modified: 2026-09-08
+modified: 2026-12-24
 author: Jason
 description: "How to conduct empirical data science and signal extraction in Obsidian using YAML taxonomies, Dataview queries, and visual Canvas dashboards."
 tags: [ai, administration, data, mastery, data-science]
 aliases: ["Data Science in Obsidian", "Empirical Signal Extraction"]
 cssclasses: []
-cover: "[[BRAND/Garden/Assets/desk-setup-in-the-jungle.jpg]]"
+cover: "[[Assets/desk-setup-in-the-jungle.jpg]]"
 ---
 > [!KEY TAKEAWAY]
 > **Empirical Signal Extraction** is the systematic filtering of raw data, media captures, and literature into validated, high-conviction insights by treating local Markdown files as structured, queryable database records. Moving beyond passive data hoarding, this methodology leverages Dataview queries, YAML taxonomies, and visual Canvas synthesis to power high-leverage decision-making.
 
 ## What is Empirical Signal Extraction?
 
-**Empirical Signal Extraction is the transition from passive information consumption to active intelligence creation.** Collecting data is trivial in an era of information abundance—bookmarking dozens of articles or archiving hundreds of PDFs takes seconds. However, data hoarding without structure creates mental noise and cognitive fatigue. 
+**Empirical Signal Extraction is the transition from passive information consumption to active intelligence creation.** Collecting data is trivial in an era of information abundance, bookmarking dozens of articles or archiving hundreds of PDFs takes seconds. However, data hoarding without structure creates mental noise and cognitive fatigue. 
 
-The objective of an empirical second brain is not storage capacity; it is the systematic extraction of actionable signals to guide creation, research, and high-stakes execution.
+The objective of a second brain is not storage capacity; it is the systematic extraction of actionable signals to guide creation, research, and high-stakes execution.
 
 > "Data hoarding is not data science. An unqueried vault is a digital graveyard; a structured vault is an empirical signal engine."
 
+>  Consult our [[Official Development Stack]]
 ---
 
 ## Passive Data Hoarding vs. Empirical Signal Extraction
@@ -34,22 +35,7 @@ The objective of an empirical second brain is not storage capacity; it is the sy
 | **Tooling Stack** | Cloud read-it-later apps and browser tabs | Obsidian, Dataview, Excalidraw, and Agentic AI |
 
 ---
-
-## Tools: Obsidian Canvas & Dataview Query Engine
-
-To conduct empirical data science in local Markdown, you pair structured querying with visual spatial synthesis:
-
-### 1. Obsidian Bases & Dataview (Structured Database Grids)
-**Dataview transforms flat Markdown files into dynamic relational database tables.** Every note containing YAML frontmatter becomes a queryable database record.
-
-```dataview
-TABLE status, author, created, tags
-FROM #Data OR #Data-Science
-WHERE status = "Active"
-SORT created DESC
-```
-
-### 2. Obsidian Canvas (Visual Spatial Synthesis)
+### Obsidian Canvas (Visual Spatial Synthesis)
 **Obsidian Canvas provides an infinite non-linear visual workbench for mapping complex macro concepts.** Humans process spatial relationships faster than linear text lists. Canvas allows you to place Dataview tables, mindmaps, media captures, and PDF excerpts onto an interactive board to discover cross-disciplinary patterns.
 
 #### Visual Canvas Dashboard Blueprint

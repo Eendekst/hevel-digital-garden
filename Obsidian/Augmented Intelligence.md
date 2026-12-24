@@ -2,7 +2,7 @@
 title: "Augmented Intelligence"
 publish: true
 created: 2026-07-11
-modified: 2026-09-08
+modified: 2026-12-24
 author: Jason
 description: "How humans achieve true augmented intelligence by delegating cognitive functions into structured, queryable local knowledge bases."
 tags: [ai, technology, philosophy, cognitive-science]
@@ -11,11 +11,11 @@ cssclasses: []
 cover: "[[mr-fire-to-mr-fire.png]]"
 ---
 > [!KEY TAKEAWAY]
-> **Augmented Intelligence (True AI)** is the intentional expansion of human cognitive capacity achieved by delegating memory, knowledge structures, and retrieval to digital tools, transforming external Markdown vaults into active extensions of biological intellect. Rather than replacing human thought with black-box automation, Augmented Intelligence elevates human agency through deterministic external substrates.
+> **Augmented Intelligence (True AI)** is the intentional expansion of human cognitive capacity achieved by delegating memory, knowledge structures, and retrieval to digital tools, transforming external Markdown vaults into active extensions of biological intellect. Rather than replacing human thought with black-box automation, Augmented Intelligence elevates human agency through deterministic external tools.
 
-## What is Augmented Intelligence?
+# Instead of trying to hold thousands of uncaptured thoughts
 
-**Augmented Intelligence is the deliberate expansion of human problem-solving and memory capacity through structured external tools.** Instead of trying to hold thousands of uncaptured thoughts, file paths, and project rules in biological working memory, you anchor them into a deterministic, local-first Obsidian vault.
+Anchor them into a deterministic, local-first [Obsidian](https://obsidian.md/) vault.
 
 When you record real-world information such as a storage room passcode in a note tagged with concrete YAML metadata (`type: asset`, `category: security`), you convert an ephemeral episodic memory into an objective, queryable database record.
 
