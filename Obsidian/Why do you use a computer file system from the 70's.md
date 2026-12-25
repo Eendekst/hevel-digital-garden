@@ -2,7 +2,7 @@
 title: "Why do you use a computer file system from the 70's"
 publish: true
 created: 2026-07-11
-modified: 2026-12-24
+modified: 2026-12-25
 author: Jason
 description: "Why hierarchical folder systems are obsolete: how Obsidian graph views and bi-directional linking liberate human thought from 1970s folders."
 tags: [technology]
@@ -11,7 +11,7 @@ cssclasses: []
 cover: "[[desk-setup-in-the-jungle.jpg]]"
 ---
 > [!KEY TAKEAWAY]
-> **Digital Sovereignty** is the principle of complete ownership over one's data and software environment, achieved by storing knowledge in open, loca files rather than proprietary, cloud-locked databases. 
+> **Digital Sovereignty** is the principle of complete ownership over one's data and software environment, achieved by storing knowledge in open, local files rather than proprietary, cloud-locked databases. 
 > Replacing the 1970s hierarchical filing cabinets with bi-directional relational graphs, Hevel unlocks data longevity and  true augmented intelligence.
 
 ## Why are 1970s Hierarchical Folders Obsolete?
