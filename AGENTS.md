@@ -32,13 +32,14 @@ Excellence must structure and optimize all generated output for human and AI cra
 ---
 
 ## 4. Tech Stack & Quartz Engine Protocols
-- **Engine Baseline:** Quartz v5.2.2 (Node >= 22, ESM, Preact, `quartz.config.yaml`)
-- **Staging / Engine Directory:** `quartz-v5-scaffold/` (transitioning to `quartz-engine/`)
+- **Engine Baseline:** Quartz v5.2.2 (Node >= 22, ESM, Preact, `quartz-engine/quartz.config.yaml`)
+- **Engine Directory:** `quartz-engine/` (with local plugins in `quartz-engine/plugins/`)
+- **Agentic Harness Skills:** `.agents/skills/` (`garden-publisher`, `garden-engine-implementer`, `garden-note-dispatcher`, `garden-briefing-repurposer`)
 - **Asset Publishing:** `publishAssets: referenced` (only bundled when referenced in published notes)
-- **Autonomous Daemon:** Pinned warm Gemma 4 e2b daemon (`scripts/gemma-publisher.mjs`) handles live `@garden` shadow sync, build gate verification, semantic commit crafting, and automated Git pushes.
+- **Autonomous Daemon & Shared Runner:** Pinned warm Gemma 4 e2b daemon & `scripts/gemma-publisher.mjs` handles live `@garden` audit/sync, build gate verification, semantic commit crafting, and automated Git pushes.
 - **Local Build Gate:**
   ```bash
-  node ./quartz/bootstrap-cli.mjs build # Must exit with code 0
+  node scripts/gemma-publisher.mjs --sync-only # Must exit with code 0
   ```
   **MANDATORY RULE:** Excellence MUST execute and verify a clean local build with 0 compilation, type, or SCSS errors BEFORE committing or pushing.
 

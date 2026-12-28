@@ -16,6 +16,9 @@ A **local daemon** is a lightweight, persistent background service running direc
 
 Instead of spinning up a model from scratch every time you ask a question, summarize a note, or run a script, the daemon stays **always warm**—eliminating cold-start latency and removing cloud API friction from everyday thinking and automation.
 
+
+>*Build your own with [Ollama](https://ollama.com/)*
+
 ---
 
 ## Why It Matters: A "Freeway" to AI

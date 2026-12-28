@@ -12,7 +12,7 @@ cover: "[[Black analyst coffee spilled.gif]]"
 ---
 I realized my Garden's structure had the form of an ring but was missing a file.
 
-![[Pasted image 20260730103522.png]]
+![[Pasted image 20260730103412.png]]
 
 # This is the file
 ___

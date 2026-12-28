@@ -15,11 +15,12 @@ type: stack
 # The Official Hevel Stack
 ___
 Building a sovereign, AI-augmented operation requires 
-* **separating where knowledge lives**
-* **how background automation runs**
-* **where deep engineering happens**
-* **how real-world cloud tasks execute**
-* **how devices connect securely**
+
+* **separating where knowledge lives** ([OBSIDIAN](https://obsidian.md/))
+* **how background automation runs** ([OLLAMA](https://ollama.com/))
+* **where deep engineering happens** ([ANTIGRAVITY](https://antigravity.google/))
+* **how real-world cloud tasks execute** ([GEMINI](https://gemini.google.com/app))
+* **how devices connect securely** ([TAILSCALE](https://tailscale.com/))
 
 The official Hevel stack is composed of five tightly integrated layers:
 
@@ -43,8 +44,7 @@ An always-warm [[AI/Local Daemon|Local Daemon]] is an AI that runs quietly in th
 
 - **Zero-Friction Inference:** Background scripts, note classifiers, and autonomous publishing pipelines run locally via Ollama models without cloud rate limits or cold-start delays.
 - **Continuous Embeddings:** Local embedding models stay available to index vault changes into semantic vectors, unloading gracefully whenever system RAM is needed by heavier applications.
-
----
+*Embedding models are a family of AI models that act as librarians and archivists other models. You cannot query them, they're mute.*
 
 ## 3. Google Antigravity — The Agentic Development Workspace
 
